@@ -1,6 +1,6 @@
 {
   "name": "GAD Apps",
-  "identifier": "com.gad.sidestore",
+  "identifier": "com.gad.feather",
   "sourceURL": "https://guilhermealves-dev.github.io/altstore-apps/apps.json",
   "iconURL": "https://raw.githubusercontent.com/guilhermealves-dev/altstore-apps/main/icons/Source.png",
   "apps": [
@@ -16,7 +16,17 @@
       "iconURL": "https://raw.githubusercontent.com/guilhermealves-dev/altstore-apps/main/icons/MedMinder.png",
       "tintColor": "1294F2",
       "size": 4434500,
-      "screenshotURLs": []
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "1.0.7",
+          "date": "2026-12-02T23:55:00Z",
+          "localizedDescription": "Correção para medicamentos aparecerem na linha do tempo apenas a partir da data em que foram cadastrados. Campo 'Orientação' atualizado com 'Ao acordar' e 'Antes de dormir'.",
+          "downloadURL": "https://github.com/guilhermealves-dev/ios-medminder/releases/download/v1.0.7/MedMinder.ipa",
+          "size": 4434500,
+          "minOSVersion": "16.0"
+        }
+      ]
     },
     {
       "name": "Spy Video Recorder",
@@ -30,7 +40,17 @@
       "iconURL": "https://raw.githubusercontent.com/guilhermealves-dev/altstore-apps/main/icons/SpyVideoRecorder.png",
       "tintColor": "E62436",
       "size": 314920,
-      "screenshotURLs": []
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-04T01:00:00Z",
+          "localizedDescription": "Versão inicial com gravação discreta OLED True Black, delay de 3 segundos com vibrações físicas, parada imediata e cofre com Face ID.",
+          "downloadURL": "https://github.com/guilhermealves-dev/altstore-apps/releases/download/v1.0.0/SpyVideoRecorder.ipa",
+          "size": 314920,
+          "minOSVersion": "16.0"
+        }
+      ]
     },
     {
       "name": "YTPlus",
@@ -44,7 +64,17 @@
       "iconURL": "https://raw.githubusercontent.com/guilhermealves-dev/altstore-apps/main/icons/YTPlus.png",
       "tintColor": "FF0033",
       "size": 126776343,
-      "screenshotURLs": []
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "21.13.6",
+          "date": "2026-11-04T00:30:00Z",
+          "localizedDescription": "Versão oficial 21.13.6 potencializada com YouTube Plus (YTLite v5.2b4).",
+          "downloadURL": "https://github.com/guilhermealves-dev/altstore-apps/releases/download/v21.13.6-ytplus/YTPlus.ipa",
+          "size": 126776343,
+          "minOSVersion": "16.0"
+        }
+      ]
     }
   ],
   "news": []
