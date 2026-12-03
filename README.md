@@ -1,13 +1,13 @@
 # GAD Apps - Fonte privada de aplicativos IOS 📱
 
-Repositório de distribuição dos meus aplicativos para iOS via **Feather** (compatível também com repositórios padrão AltStore JSON).
+Repositório de distribuição dos meus aplicativos para iOS via **Feather** ou **SideStore**.
 
 ---
 
-## 🚀 Como adicionar a Fonte no iPhone (Feather)
+## 🚀 Como adicionar a Fonte no iPhone (Feather / SideStore)
 
-1. No seu iPhone, abra o **Feather**.
-2. Vá até a aba **Sources** (Fontes) e toque no botão **`+`** (ou toque no botão **Adicionar ao Feather** na página web).
+1. No seu iPhone, abra o **Feather** ou **SideStore**.
+2. Vá até a aba **Sources** (Fontes) e toque no botão **`+`** (ou use os botões **Adicionar ao Feather** / **Adicionar ao SideStore** na página web).
 3. Cole a seguinte URL:
    ```text
    https://guilhermealves-dev.github.io/altstore-apps/apps.json
