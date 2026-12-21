@@ -9,7 +9,8 @@
       "bundleIdentifier": "com.guilherme.MedMinder",
       "developerName": "GAD Apps",
       "version": "1.0.8",
-      "versionDate": "2026-12-03T00:54:00Z",
+      "buildVersion": "9",
+      "versionDate": "2026-12-03T03:53:42Z",
       "versionDescription": "Versão 1.0.8: Correção crítica no agendamento de notificações para medicamentos com frequência 'Todos os dias'. Eliminada condição de corrida assíncrona que removia os alertas recém-agendados, otimização do limite de 64 alertas do iOS, correção ao marcar 'Tomar Agora' na tela bloqueada e novo contador de alertas ativos em Ajustes.",
       "downloadURL": "https://github.com/guilhermealves-dev/ios-medminder/releases/download/v1.0.8/MedMinder.ipa",
       "localizedDescription": "Lembrete e organizador inteligente de medicamentos para iOS. Acompanhe horários diários, registre doses tomadas, adiadas ou puladas, controle o estoque do seu armário com avisos de reposição e acompanhe seu histórico com total privacidade offline.",
@@ -20,7 +21,8 @@
       "versions": [
         {
           "version": "1.0.8",
-          "date": "2026-12-03T00:54:00Z",
+          "buildVersion": "9",
+          "date": "2026-12-03T03:53:42Z",
           "localizedDescription": "Correção crítica no agendamento de notificações 'Todos os dias' (fim da race condition assíncrona), prioridade para alarmes principais dentro do limite do iOS e contador de alertas ativos em Ajustes.",
           "downloadURL": "https://github.com/guilhermealves-dev/ios-medminder/releases/download/v1.0.8/MedMinder.ipa",
           "size": 4446852,

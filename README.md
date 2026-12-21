@@ -32,3 +32,9 @@ Repositório de distribuição dos meus aplicativos para iOS via **Feather** ou 
 * **Versão**: 21.13.6 (YTLite v5.2b4)
 * **Compatibilidade**: iOS 16.0+
 * **Descrição**: YouTube oficial com tweak YouTube Plus (YTLite v5.2b4). Bloqueio completo de anúncios e banners, reprodução em segundo plano (background playback), Picture-in-Picture nativo (YouPiP), retorno do contador de dislikes (Return YouTube Dislike), suporte a resolução 4K (YTUHD & YouQuality) e correção de proporção sem cortes de tela (DontEatMyContent).
+
+---
+
+## 🤖 Atualização automática do MedMinder
+
+A entrada do **MedMinder** (`apps.json`, `index.html` e este README) é sincronizada automaticamente com a release publicada mais recente do repositório `ios-medminder` pela Action **Update MedMinder in source** (`.github/workflows/update-medminder-source.yml`), que roda a cada 6 horas e também pode ser disparada manualmente na aba **Actions** — no disparo manual é possível informar as notas da versão nova. O script `scripts/update_medminder.py` lê versão, build, data UTC, tamanho e URL do IPA da release, preserva o histórico de versões e não altera os demais apps; se nada mudou, nenhum commit é criado. Para conferir localmente sem escrever nada: `python3 scripts/update_medminder.py --dry-run`. Testes: `python3 scripts/test_update_medminder.py`.
