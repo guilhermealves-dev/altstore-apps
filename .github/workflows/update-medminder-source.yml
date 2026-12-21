@@ -1,0 +1,61 @@
+name: Update MedMinder in source
+
+# Keeps the MedMinder entry (apps.json, index.html, README.md) in sync with
+# the latest published release of guilhermealves-dev/ios-medminder.
+# Runs on a schedule and on demand; the script is idempotent, so runs with
+# nothing new produce no commit. Only the built-in GITHUB_TOKEN of this
+# repository is used — the MedMinder repo and its releases are public.
+
+on:
+  workflow_dispatch:
+    inputs:
+      notes:
+        description: "Release notes for a brand-new version entry (optional)"
+        required: false
+        type: string
+  schedule:
+    - cron: "17 */6 * * *"
+  repository_dispatch:
+    types: [medminder-released]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-medminder-source
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Sync MedMinder entry
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Run updater tests
+        run: python3 scripts/test_update_medminder.py
+
+      - name: Sync MedMinder entry with latest release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RELEASE_NOTES: ${{ inputs.notes }}
+        run: |
+          if [ -n "$RELEASE_NOTES" ]; then
+            python3 scripts/update_medminder.py --notes "$RELEASE_NOTES"
+          else
+            python3 scripts/update_medminder.py
+          fi
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet; then
+            echo "Source already in sync; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add apps.json index.html README.md
+          VERSION=$(python3 -c "import json; print(next(a['version'] for a in json.load(open('apps.json'))['apps'] if a['name'] == 'MedMinder'))")
+          git commit -m "chore: sincronizar MedMinder v$VERSION na fonte AltStore"
+          git push
