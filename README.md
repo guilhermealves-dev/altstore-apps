@@ -26,7 +26,7 @@ Repositório de distribuição dos meus aplicativos para iOS via **Feather** ou 
 ### 🕶️ Spy Video Recorder
 * **Versão**: 1.0.0
 * **Compatibilidade**: iOS 16.0+
-* **Descrição**: Gravador de vídeo discreto com tela preta pura (OLED Pitch Black), delay de 3 segundos com 3 pulsos de vibração física, parada imediata com vibração longa, suporte a botões de volume físicos, câmera frontal e traseira, e cofre criptografado com Face ID.
+* **Descrição**: Gravador de vídeo discreto com tela preta pura (OLED Pitch Black), delay de 3 segundos com 3 pulsos de vibração física, parada imediata com vibração longa, suporte a botões de volume físicos, câmera frontal e traseira, e cofre privado fora do app Fotos, acessível só com Face ID.
 
 ### 🔴 YTPlus
 * **Versão**: 21.13.6 (YTLite v5.2b4)
