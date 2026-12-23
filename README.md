@@ -2,6 +2,8 @@
 
 Repositório de distribuição dos meus aplicativos para iOS via **Feather** ou **SideStore**.
 
+> **Aviso:** Fonte privada de aplicativos iOS, destinada exclusivamente a uso pessoal. A instalação e o uso são de responsabilidade exclusiva do usuário, inclusive quanto à legislação aplicável.
+
 ---
 
 ## 🚀 Como adicionar a Fonte no iPhone (Feather / SideStore)
